@@ -1,0 +1,21 @@
+SL-Engine — Proprietary Software License Notice
+
+Copyright (c) 2026 Fnx Studios. All rights reserved.
+
+This repository and the published @fnx/sl-engine npm package (the "Software")
+are proprietary to Fnx Studios unless you hold a separate written license
+agreement that expressly grants additional rights.
+
+You may not copy, modify, merge, publish, distribute, sublicense, sell, or
+otherwise use the Software, in whole or in part, except as permitted by a
+written agreement with Fnx Studios or as required for your organization's
+internal evaluation under terms agreed with Fnx Studios.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+FNX STUDIOS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For licensing, commercial use, or redistribution terms, contact Fnx Studios.

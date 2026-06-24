@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@fnx/sl-engine": [
+        "./vendor/sl-engine/dist/index"
+      ],
+      "@fnx/sl-engine/composition": [
+        "./vendor/sl-engine/dist/composition/index"
+      ],
+      "@fnx/sl-engine/testing": [
+        "./vendor/sl-engine/dist/testing/index"
+      ],
+      "@fnx/sl-engine/recovery": [
+        "./vendor/sl-engine/dist/recovery/index"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "cleopatra-demo",
+  "version": "1.0.0",
+  "description": "Cleopatra Demo Slot — SL-Engine integration game",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node tools/run-ts.mjs tools/dev.ts",
+    "build": "node tools/run-ts.mjs tools/build.ts",
+    "typecheck": "tsc --noEmit",
+    "assets": "node tools/run-ts.mjs tools/assets.ts",
+    "doctor": "node tools/run-ts.mjs tools/doctor.ts",
+    "clean": "node -e \"const fs=require('node:fs');fs.rmSync('dist',{recursive:true,force:true});const dir='generated';if(fs.existsSync(dir)){for(const file of fs.readdirSync(dir)){if(file.endsWith('.json'))fs.rmSync(dir+'/'+file,{force:true});}}\""
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-pixi-v8": "4.2.115",
+    "@fnx/sl-engine": "file:./vendor/sl-engine",
+    "@tweenjs/tween.js": "25.0.0",
+    "howler": "2.2.4",
+    "pixi.js": "8.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "esbuild": "0.28.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "zod": "3.25.76"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

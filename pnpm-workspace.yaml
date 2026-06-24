@@ -1,0 +1,10 @@
+# Standalone starter is a single-package workspace root (required whenever pnpm-workspace.yaml exists).
+packages:
+  - "."
+
+# pnpm 11+: install policy and overrides live here (not package.json#pnpm).
+allowBuilds:
+  esbuild: true
+
+overrides:
+  esbuild: "0.28.0"
